@@ -1,13 +1,15 @@
 安装ss
-apt-get install shadowsocks
-apt install python-pip
-pip install shadowsocks
+1. apt-get install shadowsocks
+2. apt install python-pip
+3. pip install shadowsocks
+
+***
 
 修改ss配置
-cd /etc/shadowsocks/
-vi config.json
-
-{
+1. cd /etc/shadowsocks/
+2. vi config.json
+3. 配置如下
+`{
     "server":"0.0.0.0",
     "server_port":8388,
     "local_address": "127.0.0.1",
@@ -18,7 +20,10 @@ vi config.json
     "fast_open": false,
     "workers": 1,
     "prefer_ipv6": false
-}
+}`
 
-ssserver -c /etc/shadowsocks/config.json -d start
+***
+
+启动ssserver
+1. ssserver -c /etc/shadowsocks/config.json -d start
 
