@@ -1,11 +1,11 @@
-安装ss
+## 安装ss
 1. apt-get install shadowsocks
 2. apt install python-pip
 3. pip install shadowsocks
 
 ***
 
-修改ss配置
+## 修改ss配置
 1. cd /etc/shadowsocks/
 2. vi config.json
 3. 配置如下
@@ -24,6 +24,6 @@
 
 ***
 
-启动ssserver
+## 启动ssserver
 1. ssserver -c /etc/shadowsocks/config.json -d start
 
